@@ -1,1 +1,2 @@
 - **Sendgrid**: the free tier has been limited to 30 days
+- [**Nanobox**](http://nanobox.io/): free tier does not include hosting providers costs (DO, AWS, etc).
