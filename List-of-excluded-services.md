@@ -1,2 +1,3 @@
+- [**dply**](https://dply.co/): servers are only free for two hours, still useful for testing/prototyping
+- [**Nanobox**](http://nanobox.io/): free tier does not include hosting providers costs (DO, AWS, etc). 
 - **Sendgrid**: the free tier has been limited to 30 days
-- [**Nanobox**](http://nanobox.io/): free tier does not include hosting providers costs (DO, AWS, etc).
